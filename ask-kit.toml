@@ -10,6 +10,7 @@ cite = "the log file and line number, the time, and the signature or request id 
 instructions = "instructions.md"
 scripts = "scripts"
 bench = "bench/questions.json"
+fits = ["*.log", "*.log.gz", "logs"]
 
 [[settings]]
 key = "WORKDIR"
